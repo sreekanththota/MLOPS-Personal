@@ -1,0 +1,29 @@
+{
+  // Use the project's conda environment
+  "python.defaultInterpreterPath": "/opt/anaconda3/envs/MLOPS-Personal/bin/python",
+  "python.terminal.activateEnvironment": true,
+
+  // Tests
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": ["tests"],
+
+  // Format and lint Python with Ruff on save
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+
+  // Keep clutter out of the file explorer
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.ruff_cache": true
+  },
+
+  // Git
+  "git.autofetch": true,
+  "git.confirmSync": false
+}

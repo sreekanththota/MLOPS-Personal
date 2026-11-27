@@ -7,3 +7,5 @@ venv/
 .ipynb_checkpoints/
 mlruns/
 *.log
+.pytest_cache/
+.ruff_cache/
